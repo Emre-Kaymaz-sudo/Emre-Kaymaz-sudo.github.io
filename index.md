@@ -24,6 +24,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 6 | Array-Based Linked List & Recursion | Used array indexes as links, recycled freed slots, and wrote recursive reverse traversal and palindrome checks. | [view](https://github.com/Emre-Kaymaz-sudo/Emre-Kaymaz-sudo.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Implemented array and linked stacks, circular and linked queues, and a bracket checker that uses a stack. | [view](https://github.com/Emre-Kaymaz-sudo/Emre-Kaymaz-sudo.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Counted comparisons for sequential, binary, and interpolation search, and handled hash collisions with linear probing and separate chaining. | [view](https://github.com/Emre-Kaymaz-sudo/Emre-Kaymaz-sudo.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Implemented selection, insertion, merge, and quick sort, then compared their run times on the same input sizes. | [view](https://github.com/Emre-Kaymaz-sudo/Emre-Kaymaz-sudo.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -35,6 +36,13 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Stack / Queue | – | O(1) | O(1) |
 | Binary search (sorted array) | O(log n) | – | – |
 | Hash table | O(1) average | O(1) average | – |
+
+| Sort | Best | Worst |
+|---|:---:|:---:|
+| Selection sort | O(n²) | O(n²) |
+| Insertion sort | O(n) | O(n²) |
+| Merge sort | O(n log n) | O(n log n) |
+| Quick sort | O(n log n) | O(n²) |
 
 ---
 
