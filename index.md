@@ -31,18 +31,10 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Structure / algorithm | Search | Insert | Delete |
 |---|:---:|:---:|:---:|
-| Array list | O(n) | O(n) | O(n) |
 | Linked list | O(n) | O(1) at the front | O(n) |
 | Stack / Queue | – | O(1) | O(1) |
 | Binary search (sorted array) | O(log n) | – | – |
 | Hash table | O(1) average | O(1) average | – |
-
-| Sort | Best | Worst |
-|---|:---:|:---:|
-| Selection sort | O(n²) | O(n²) |
-| Insertion sort | O(n) | O(n²) |
-| Merge sort | O(n log n) | O(n log n) |
-| Quick sort | O(n log n) | O(n²) |
 
 ---
 
